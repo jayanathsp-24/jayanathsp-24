@@ -1,5 +1,5 @@
 # Hi there, I'm Jayanath! 👋
-### Welcome to my GitHub Workspace (@Zeera-Devz) 🚀
+### Welcome to my GitHub Workspace 🚀
 
 I'm an IT undergraduate at the **University of Moratuwa**, passionate about bridging the gap between hardware and software. I love diving into everything from low-level circuit design and embedded systems to full-stack web development and ethical hacking. 
 
