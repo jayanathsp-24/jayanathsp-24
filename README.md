@@ -7,7 +7,7 @@ I'm an IT undergraduate at the **University of Moratuwa**, passionate about brid
 
 ### 🔭 What I'm Doing & Where I'm Going
 
-*   🎓 **Academics:** Studying Computer Science, Data Communication, and Urban Informatics.
+*   🎓 **Academics:** Studying IT
 *   💻 **Software Engineering:** Building full-stack web apps, including backend development for a Smart Restaurant POS System and a Python-based Library Management System.
 *   🔌 **Hardware & IoT:** Designing circuits and working hands-on with ESP32 microcontrollers. Currently building an Air DJ LED Backdrop (Handling Hardware & Circuit Design) and a custom Octapad.
 *   🔐 **Cybersecurity:** Sharpening my ethical hacking and digital forensics skills using Kali Linux and TryHackMe.
