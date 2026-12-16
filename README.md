@@ -28,12 +28,12 @@ I build web and mobile apps with TypeScript and write Python services for them. 
 
 | Area | Technologies |
 | --- | --- |
-| Languages | TypeScript, Python, Java |
-| Web & mobile | React, Next.js, React Native, Expo, Tailwind CSS |
-| APIs & AI | FastAPI, SQLAlchemy, Google ADK |
-| Storage & background jobs | PostgreSQL, Redis, Celery |
-| Build & test | Vite, Maven, pytest, Ruff |
-| Containers & CI | Docker, GitHub Actions |
+| Languages | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="18" height="18" alt="" />&nbsp;Python · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="18" height="18" alt="" />&nbsp;JavaScript · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="18" height="18" alt="" />&nbsp;TypeScript · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="18" height="18" alt="" />&nbsp;Java |
+| Web & mobile | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" alt="" />&nbsp;React · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="18" height="18" alt="" />&nbsp;Next.js · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="18" height="18" alt="" />&nbsp;React Native · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="18" height="18" alt="" />&nbsp;Expo · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="18" height="18" alt="" />&nbsp;Tailwind CSS |
+| APIs & AI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="18" height="18" alt="" />&nbsp;FastAPI · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlalchemy/sqlalchemy-original.svg" width="18" height="18" alt="" />&nbsp;SQLAlchemy · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg" width="18" height="18" alt="" />&nbsp;Google ADK |
+| Storage & background jobs | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="18" height="18" alt="" />&nbsp;PostgreSQL · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="18" height="18" alt="" />&nbsp;Redis · <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/celery.svg" width="18" height="18" alt="" />&nbsp;Celery |
+| Build & test | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vite/vite-original.svg" width="18" height="18" alt="" />&nbsp;Vite · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg" width="18" height="18" alt="" />&nbsp;Maven · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original.svg" width="18" height="18" alt="" />&nbsp;pytest · <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/ruff.svg" width="18" height="18" alt="" />&nbsp;Ruff |
+| Containers & CI | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="18" height="18" alt="" />&nbsp;Docker · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="18" height="18" alt="" />&nbsp;GitHub Actions |
 
 ## Connect with me
 
